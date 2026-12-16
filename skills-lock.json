@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "docker": {
+      "source": "codewithmukesh/dotnet-agent-kit",
+      "sourceType": "github",
+      "skillPath": "skills/docker/SKILL.md",
+      "computedHash": "76b152220d6c18a6ecd9484d4021dc9188460ce1aa537d08a42dd55b6816b822"
+    },
+    "fastapi-development": {
+      "source": "aj-geddes/useful-ai-prompts",
+      "sourceType": "github",
+      "skillPath": "skills/fastapi-development/SKILL.md",
+      "computedHash": "2b0498d6e7c510d09e60dab8a1c6f001c218a3904cabd167f0d1749cb6a407b1"
+    },
+    "langchain-development": {
+      "source": "mindrally/skills",
+      "sourceType": "github",
+      "skillPath": "langchain-development/SKILL.md",
+      "computedHash": "e8a0c3949a2844b530f74f4e1cbb270fdaf2202ca1c74c69c332498128511899"
+    },
+    "mcp-builder": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/mcp-builder/SKILL.md",
+      "computedHash": "2e3a22ac4f37f654f7aeed55c72776b06c5c2d0e39489f72109f66211d997648"
+    },
+    "root-cause-analysis": {
+      "source": "aj-geddes/useful-ai-prompts",
+      "sourceType": "github",
+      "skillPath": "skills/root-cause-analysis/SKILL.md",
+      "computedHash": "8fff88b140eae44f6076c423702c00da8c74943f702e251e57cb48b01017b989"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "computedHash": "737b472c70deff2b4ab776e3a3075302656d0c8d6b81b0316ce9e323bcfc47a2"
+    }
+  }
+}
