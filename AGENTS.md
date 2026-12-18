@@ -149,3 +149,16 @@ Follow this implementation sequence:
 8. Testing and evaluation.
 
 **Core principle:** Build a reliable, evidence-driven diagnostic system. Prioritize correctness, security and actionable engineering guidance over unnecessary complexity or autonomous behavior.
+
+### 13. Infrastructure lifecycle and cost control
+
+The Kubernetes environment is hosted on AWS and is **ephemeral**.
+
+- AWS resources (cluster host, Elastic IP, security group) are provisioned with Terraform in `infra/cluster/terraform/`; the Kubernetes cluster itself is managed by kind.
+- The cluster and the EC2 host must not run when they are not actively in use.
+- Bring the environment up with `infra/cluster/up.ps1` and tear it down with `infra/cluster/down.ps1` around every working session.
+- All cluster configuration is version-controlled; never change infrastructure by hand in the AWS console.
+- Before creating infrastructure, state the estimated cost. Keep an AWS billing alarm active at all times.
+- After teardown, verify that no EC2 instances, EBS volumes or elastic IPs were left behind.
+- Any test or evaluation run that requires the cluster must create it at the start and delete it at the end of the run, and report what was created and destroyed.
+- The EC2 host is stopped when idle.
